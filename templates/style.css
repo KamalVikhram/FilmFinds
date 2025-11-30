@@ -1,0 +1,270 @@
+/* ---------------------------------------------------------
+   FONT
+--------------------------------------------------------- */
+@import url('https://fonts.cdnfonts.com/css/br-segma');
+
+* {
+    font-family: 'Lil Grotesk', 'LilGrotesk-Regular', system-ui, sans-serif;
+    font-family: 'BR Segma', 'BR Segma 300', system-ui,sans-serif;
+}
+
+
+/* ---------------------------------------------------------
+   BACKGROUND EFFECT
+--------------------------------------------------------- */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.gradio-container {
+    background: radial-gradient(circle at top, #262338 0%, #050509 55%, #000000 100%) !important;
+    color: #fff;
+
+    /* Smooth fade-in */
+    animation: fadein 0.9s ease-out;
+}
+
+@keyframes fadein {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+        filter: blur(2px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+        filter: blur(0);
+    }
+}
+
+
+/* ---------------------------------------------------------
+   LAYOUT
+--------------------------------------------------------- */
+.overlay {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    padding-top: 60px;
+}
+
+.center-container {
+    width: 100%;
+    max-width: 900px;
+}
+
+
+/* ---------------------------------------------------------
+   TITLE + TYPING HEADER
+--------------------------------------------------------- */
+
+.app-title {
+    text-align: center;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.looking-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 15px;
+    font-size: 20px;
+    color: #ddd;
+}
+
+.typing-cursor {
+    width: 16px;
+    height: 24px;
+}
+
+@keyframes blinkCursor {
+    0%, 100% { border-color: transparent; }
+    50% { border-color: #b58cff; }
+}
+
+
+/* ---------------------------------------------------------
+   GENRE BUTTONS
+--------------------------------------------------------- */
+
+.genre-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.genre-btn,
+.genre-btn-primary {
+    padding: 10px 18px !important;
+    font-size: 14px !important;
+    border-radius: 12px !important;
+    min-width: 130px;
+    cursor: pointer;
+    transition: all 0.18s ease-out;
+}
+
+.genre-btn {
+    background: transparent !important;
+    border: 1px solid #3a3459 !important;
+    color: #d0cfff !important;
+}
+
+.genre-btn:hover {
+    background: rgba(118, 80, 255, 0.15) !important;
+    border-color: #7d5bff !important;
+}
+
+.genre-btn-primary {
+    background: linear-gradient(135deg, #915bff, #c25bff) !important;
+    color: #fff !important;
+    border: 1px solid #915bff !important;
+    font-weight: 600;
+}
+
+.genre-btn-primary:hover {
+    filter: brightness(1.1);
+}
+
+.genre-btn-active {
+    background: linear-gradient(135deg, #915bff, #c25bff) !important;
+    color: #fff !important;
+    border: 1px solid #915bff !important;
+    font-weight: 600 !important;
+    box-shadow: 0px 0px 10px rgba(180, 120, 255, 0.4);
+}
+
+/* ---------------------------------------------------------
+   SEARCH BOX
+--------------------------------------------------------- */
+
+.search-box {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    margin-top: 10px;
+}
+
+.search-box > div {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.search-box textarea {
+    width: 100% !important;
+    background: transparent !important;
+    border: none !important;
+    border-bottom: 2px solid #444 !important;
+
+    font-size: 26px !important;
+    letter-spacing: 3px;
+    color: #fff !important;
+    text-transform: uppercase;
+
+    padding: 12px 4px !important;
+    border-radius: 0 !important;
+
+    overflow: hidden !important;
+    resize: none !important;
+
+    transition: border-color 0.25s ease;
+}
+
+.search-box textarea::placeholder {
+    color: #bcbac9 !important;
+    opacity: 0.4 !important;
+}
+
+.search-box textarea:focus {
+    outline: none !important;
+    border-bottom: 2px solid #b58cff !important;
+}
+
+
+/* ---------------------------------------------------------
+   MOVIE CARDS (Clean & modern)
+--------------------------------------------------------- */
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 22px;
+    margin-top: 25px;
+
+    animation: fadein 0.6s ease-out;
+}
+
+.card {
+    width: 230px;
+    background: rgba(7, 7, 14, 0.88);
+    border-radius: 14px;
+    overflow: hidden;
+    color: white;
+    backdrop-filter: blur(6px);
+    box-shadow: 0px 6px 22px rgba(0,0,0,0.6);
+    transition: transform 0.2s ease-out, box-shadow 0.2s ease-out;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 12px 28px rgba(0,0,0,0.9);
+}
+
+.poster {
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+}
+
+.card h4 {
+    margin: 10px;
+    font-size: 16px;
+}
+
+.card p {
+    margin: 0 10px 12px 10px;
+    font-size: 13px;
+    color: #c0c0d8;
+}
+
+.card a {
+    margin: 0 10px 12px 10px;
+    display: inline-block;
+    color: #b58cff;
+}
+
+
+/* ---------------------------------------------------------
+   PAGINATION
+--------------------------------------------------------- */
+
+.pagination-row {
+    margin-top: 18px;
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    color: #e0deff;
+    font-size: 13px;
+}
+
+.pagination-btn {
+    padding: 6px 18px !important;
+    border-radius: 30px !important;
+    background: #15101f !important;
+    border: 1px solid #3b345f !important;
+    color: #e0deff !important;
+    transition: all 0.15s ease-out;
+}
+
+.pagination-btn:hover {
+    border-color: #915bff !important;
+    color: #bfa4ff !important;
+}

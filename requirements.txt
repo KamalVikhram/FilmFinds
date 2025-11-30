@@ -1,0 +1,8 @@
+pandas
+numpy
+scikit-learn
+scipy
+surprise
+nltk
+gradio
+requests

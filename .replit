@@ -24,3 +24,8 @@ args = "python main.py"
 
 [workflows.workflow.metadata]
 outputType = "console"
+
+[[ports]]
+localPort = 7860
+externalPort = 80
+exposeLocalhost = true
